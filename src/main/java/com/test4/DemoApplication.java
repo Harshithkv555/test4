@@ -8,6 +8,7 @@ public class DemoApplication {
 
 	int x = 100; //Jackie
 
+	Coolie = 1000crores
 
 
 	public static void main(String[] args) {
